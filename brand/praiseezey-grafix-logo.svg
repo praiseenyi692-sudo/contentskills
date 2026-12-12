@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+<title>Praiseezey Grafix logo</title>
+<desc>Original square-framed geometric monogram above the two-line Praiseezey Grafix wordmark in mature burnt orange.</desc>
+<rect width="1000" height="1000" fill="#FFFFFF"/>
+<rect x="50" y="50" width="900" height="900" fill="none" stroke="#C7470A" stroke-width="30"/>
+<g fill="#C7470A">
+<path d="M356 160 L650 130 L644 185 L405 210 L364 525 L420 519 L447 335 L582 321 L576 377 L495 385 L482 470 L604 458 L597 515 L431 531 L419 590 L305 600 Z"/>
+<path d="M447 335 L582 321 L576 377 L495 385 L482 470 L431 474 L445 393 L510 388 L514 374 L451 380 Z"/>
+</g>
+<g fill="#C7470A" font-family="Arial, Helvetica, sans-serif" font-weight="800">
+<text x="230" y="680" font-size="104" letter-spacing="-5">Praiseezey</text>
+<text x="460" y="790" font-size="104" letter-spacing="-5">Grafix</text>
+</g>
+</svg>
