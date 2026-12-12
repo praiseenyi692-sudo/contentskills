@@ -2,7 +2,7 @@
 
 > Working brand brief for ContentSkills. Review and update as the agency grows.
 > Brand name: **Praiseezey Grafix**
-> Handle: **TBD — confirm the exact social handle before publishing**
+> Handle: ****#praiseezey****
 > Market: Nigeria and international clients
 > Positioning: Premium creative agency, starting solo and growing into a team
 
